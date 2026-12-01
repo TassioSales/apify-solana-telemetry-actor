@@ -1,0 +1,36 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Solana Telemetry Overview",
+      "transformation": {
+        "fields": [
+          "record_type",
+          "endpoint_name",
+          "status",
+          "latency_ms",
+          "current_slot",
+          "avg_tps",
+          "peak_tps",
+          "congestion_level",
+          "timestamp_utc"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "record_type": { "label": "Type", "format": "text" },
+          "endpoint_name": { "label": "Endpoint / Network", "format": "text" },
+          "status": { "label": "Status", "format": "text" },
+          "latency_ms": { "label": "Latency (ms)", "format": "number" },
+          "current_slot": { "label": "Slot", "format": "number" },
+          "avg_tps": { "label": "Avg TPS", "format": "number" },
+          "peak_tps": { "label": "Peak TPS", "format": "number" },
+          "congestion_level": { "label": "Congestion", "format": "text" },
+          "timestamp_utc": { "label": "Timestamp (UTC)", "format": "date" }
+        }
+      }
+    }
+  }
+}

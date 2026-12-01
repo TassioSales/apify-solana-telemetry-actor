@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "solana-rpc-telemetry-monitor",
+  "title": "Solana Network Telemetry & RPC Health Monitor",
+  "description": "Real-time Solana mainnet TPS, slot height, epoch progress, circulating supply, multi-endpoint RPC latency benchmarking, and automated congestion anomaly scoring for Web3 developers and AI agents.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

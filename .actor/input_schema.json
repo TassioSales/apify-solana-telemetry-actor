@@ -1,0 +1,28 @@
+{
+  "title": "Solana Network Telemetry & RPC Health Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "customRpcUrls": {
+      "title": "Custom Solana RPC URLs",
+      "type": "array",
+      "description": "Optional list of custom Solana RPC endpoints to benchmark alongside default public nodes.",
+      "editor": "stringList",
+      "default": []
+    },
+    "performanceSamples": {
+      "title": "TPS Performance Samples",
+      "type": "integer",
+      "description": "Number of recent 1-minute Solana mainnet TPS samples to fetch (1 to 30).",
+      "default": 10,
+      "minimum": 1,
+      "maximum": 30
+    },
+    "includeSupply": {
+      "title": "Include SOL Supply Metrics",
+      "type": "boolean",
+      "description": "Fetch circulating and non-circulating SOL supply breakdown.",
+      "default": true
+    }
+  }
+}
